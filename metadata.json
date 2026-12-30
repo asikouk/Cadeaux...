@@ -1,0 +1,6 @@
+{
+  "name": "DREAMS Gift — Box cadeaux personnalisées",
+  "description": "Découvrez le catalogue Dreams Gift (12 box pour femmes, hommes et enfants), personnalisez votre coffret et envoyez votre précommande directement sur WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
